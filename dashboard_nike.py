@@ -16,36 +16,130 @@ st.markdown("""
 section[data-testid="stSidebar"] { display: none; }
 .stApp { background: #F0F2F5; }
 [data-testid="stHeader"] { background: rgba(240,242,245,.9); backdrop-filter: blur(6px); }
-.block-container { max-width: 1560px; padding-top: 1rem; padding-bottom: 2rem; }
+
+/* CONTENEDOR PRINCIPAL */
+section[data-testid="stMain"] > div[data-testid="stMainBlockContainer"] {
+    max-width: 1560px;
+    margin: 0 auto;
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
 .hero {
     background: linear-gradient(130deg, #111 0%, #1c1c1c 55%, #2b2b2b 100%);
-    border-radius: 20px; padding: 22px 28px; margin-bottom: 16px;
+    border-radius: 20px;
+    padding: 22px 28px;
+    margin-bottom: 16px;
 }
-.hero h1 { color:#fff; margin:0; font-size:2rem; font-weight:800; letter-spacing:-.02em; }
-.hero span { color:#FF5A1F; }
+
+.hero h1 {
+    color: #fff;
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -.02em;
+}
+
+.hero span { color: #FF5A1F; }
+
 .filter-bar {
-    background:#fff; border-radius:16px; padding:12px 18px 8px 18px;
-    margin-bottom:16px; border:1px solid #e4e7ec;
-    box-shadow:0 4px 16px rgba(0,0,0,.06);
+    background: #fff;
+    border-radius: 16px;
+    padding: 12px 18px 8px 18px;
+    margin-bottom: 16px;
+    border: 1px solid #e4e7ec;
+    box-shadow: 0 4px 16px rgba(0,0,0,.06);
 }
-.stSelectbox label { font-weight:700 !important; color:#1f2937 !important; font-size:.88rem !important; }
-.stCheckbox label p { font-weight:600 !important; color:#374151 !important; font-size:.88rem !important; }
+
+.stSelectbox label {
+    font-weight: 700 !important;
+    color: #1f2937 !important;
+    font-size: .88rem !important;
+}
+
+.stCheckbox label p {
+    font-weight: 600 !important;
+    color: #374151 !important;
+    font-size: .88rem !important;
+}
+
 .kpi-card {
-    background:#fff; border-radius:16px; padding:16px 20px 12px 20px;
-    box-shadow:0 4px 16px rgba(0,0,0,.07); border:1px solid #e4e7ec; min-height:100px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 16px 20px 12px 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,.07);
+    border: 1px solid #e4e7ec;
+    min-height: 100px;
 }
-.kpi-label { color:#6b7280; font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:4px; }
-.kpi-value { color:#111827; font-size:1.75rem; font-weight:800; line-height:1.1; letter-spacing:-.02em; }
-.kpi-delta-pos { color:#16a34a; font-size:.82rem; font-weight:700; margin-top:4px; }
-.kpi-delta-neg { color:#dc2626; font-size:.82rem; font-weight:700; margin-top:4px; }
-.kpi-delta-neu { color:#9ca3af; font-size:.82rem; font-weight:600; margin-top:4px; }
+
+.kpi-label {
+    color: #6b7280;
+    font-size: .78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    margin-bottom: 4px;
+}
+
+.kpi-value {
+    color: #111827;
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -.02em;
+}
+
+.kpi-delta-pos {
+    color: #16a34a;
+    font-size: .82rem;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+.kpi-delta-neg {
+    color: #dc2626;
+    font-size: .82rem;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+.kpi-delta-neu {
+    color: #9ca3af;
+    font-size: .82rem;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
 .chart-card {
-    background:#fff; border-radius:16px; padding:14px 16px 8px 16px;
-    border:1px solid #e4e7ec; box-shadow:0 4px 16px rgba(0,0,0,.06); margin-bottom:14px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 14px 16px 8px 16px;
+    border: 1px solid #e4e7ec;
+    box-shadow: 0 4px 16px rgba(0,0,0,.06);
+    margin-bottom: 14px;
 }
-.chart-title { color:#111827; font-size:1rem; font-weight:700; margin-bottom:1px; }
-.chart-sub   { color:#9ca3af; font-size:.77rem; margin-bottom:6px; }
-.note { color:#9ca3af; font-size:.78rem; margin-top:8px; text-align:center; }
+
+.chart-title {
+    color: #111827;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 1px;
+}
+
+.chart-sub {
+    color: #9ca3af;
+    font-size: .77rem;
+    margin-bottom: 6px;
+}
+
+.note {
+    color: #9ca3af;
+    font-size: .78rem;
+    margin-top: 8px;
+    text-align: center;
+}
 </style>
 """, unsafe_allow_html=True)
 

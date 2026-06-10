@@ -15,16 +15,44 @@ st.markdown("""
 <style>
 section[data-testid="stSidebar"] { display: none; }
 .stApp { background: #F0F2F5; }
-[data-testid="stHeader"] { background: rgba(240,242,245,.9); backdrop-filter: blur(6px); }
+
+/* Oculta UI extra de Streamlit para ganar ancho */
+div[data-testid="stToolbar"] {
+    visibility: hidden;
+    height: 0%;
+    position: fixed;
+}
+div[data-testid="stDecoration"] {
+    visibility: hidden;
+    height: 0%;
+    position: fixed;
+}
+div[data-testid="stStatusWidget"] {
+    visibility: hidden;
+    height: 0%;
+    position: fixed;
+}
+#MainMenu {
+    visibility: hidden;
+    height: 0%;
+}
+header {
+    visibility: hidden;
+    height: 0%;
+}
+footer {
+    visibility: hidden;
+    height: 0%;
+}
 
 /* CONTENEDOR PRINCIPAL */
 section[data-testid="stMain"] > div[data-testid="stMainBlockContainer"] {
-    max-width: 1560px;
+    max-width: 1680px;
     margin: 0 auto;
-    padding-top: 1rem;
-    padding-bottom: 2rem;
-    padding-left: 1rem;
-    padding-right: 1rem;
+    padding-top: 0.6rem;
+    padding-bottom: 1.5rem;
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
 }
 
 .hero {
@@ -47,8 +75,8 @@ section[data-testid="stMain"] > div[data-testid="stMainBlockContainer"] {
 .filter-bar {
     background: #fff;
     border-radius: 16px;
-    padding: 12px 18px 8px 18px;
-    margin-bottom: 16px;
+    padding: 10px 14px 6px 14px;
+    margin-bottom: 14px;
     border: 1px solid #e4e7ec;
     box-shadow: 0 4px 16px rgba(0,0,0,.06);
 }
@@ -56,27 +84,27 @@ section[data-testid="stMain"] > div[data-testid="stMainBlockContainer"] {
 .stSelectbox label {
     font-weight: 700 !important;
     color: #1f2937 !important;
-    font-size: .88rem !important;
+    font-size: .84rem !important;
 }
 
 .stCheckbox label p {
     font-weight: 600 !important;
     color: #374151 !important;
-    font-size: .88rem !important;
+    font-size: .84rem !important;
 }
 
 .kpi-card {
     background: #fff;
     border-radius: 16px;
-    padding: 16px 20px 12px 20px;
+    padding: 14px 16px 10px 16px;
     box-shadow: 0 4px 16px rgba(0,0,0,.07);
     border: 1px solid #e4e7ec;
-    min-height: 100px;
+    min-height: 92px;
 }
 
 .kpi-label {
     color: #6b7280;
-    font-size: .78rem;
+    font-size: .74rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: .05em;
@@ -85,29 +113,29 @@ section[data-testid="stMain"] > div[data-testid="stMainBlockContainer"] {
 
 .kpi-value {
     color: #111827;
-    font-size: 1.75rem;
+    font-size: 1.55rem;
     font-weight: 800;
-    line-height: 1.1;
+    line-height: 1.08;
     letter-spacing: -.02em;
 }
 
 .kpi-delta-pos {
     color: #16a34a;
-    font-size: .82rem;
+    font-size: .78rem;
     font-weight: 700;
     margin-top: 4px;
 }
 
 .kpi-delta-neg {
     color: #dc2626;
-    font-size: .82rem;
+    font-size: .78rem;
     font-weight: 700;
     margin-top: 4px;
 }
 
 .kpi-delta-neu {
     color: #9ca3af;
-    font-size: .82rem;
+    font-size: .78rem;
     font-weight: 600;
     margin-top: 4px;
 }
@@ -115,7 +143,7 @@ section[data-testid="stMain"] > div[data-testid="stMainBlockContainer"] {
 .chart-card {
     background: #fff;
     border-radius: 16px;
-    padding: 14px 16px 8px 16px;
+    padding: 12px 14px 8px 14px;
     border: 1px solid #e4e7ec;
     box-shadow: 0 4px 16px rgba(0,0,0,.06);
     margin-bottom: 14px;
@@ -123,20 +151,20 @@ section[data-testid="stMain"] > div[data-testid="stMainBlockContainer"] {
 
 .chart-title {
     color: #111827;
-    font-size: 1rem;
+    font-size: .96rem;
     font-weight: 700;
     margin-bottom: 1px;
 }
 
 .chart-sub {
     color: #9ca3af;
-    font-size: .77rem;
+    font-size: .74rem;
     margin-bottom: 6px;
 }
 
 .note {
     color: #9ca3af;
-    font-size: .78rem;
+    font-size: .76rem;
     margin-top: 8px;
     text-align: center;
 }
